@@ -1,0 +1,6 @@
+Thunderx Hub -
+loadstring(game:HttpGet('https://raw.githubusercontent.com/thunderXhub/ThunderXHUB/refs/heads/main/loader'))()
+vertex -
+loadstring(game:HttpGet('https://raw.smokingscripts.org/vertex.lua'))()
+foxname -
+loadstring(game:HttpGet("https://raw.githubusercontent.com/xv3gasx/Murder-Mystery-2/refs/heads/main/Release.lua"))()
