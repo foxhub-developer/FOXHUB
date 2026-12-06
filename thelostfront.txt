@@ -1,2 +1,0 @@
-Xeno lost front - 
-loadstring(game:HttpGet("https://pastebin.com/raw/E8EV6d2c"))()
